@@ -1,10 +1,13 @@
 # Welcome to the proxy-brute-force wiki!
 
+## Usage:
+
 proxybf.py - It's a Simple Proxy Authentication Brute forcer. 
 
-root@zakan:~ # python proxybf.py 
+root@zakan:~ # python proxybf.py --help 
 
-Usage: proxybf.py [ -i Proxy IP ] [ -p Proxy port ] [ -c CODE ][ -U Usernames File ] [ -P Passwords File ]
+Usage: 
+  proxybf.py [ -i Proxy IP ] [ -p Proxy port ] [ -c CODE ][ -U Usernames File ] [ -P Passwords File ]
 
 
 Options:
