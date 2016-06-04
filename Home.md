@@ -1,4 +1,4 @@
-# Welcome to the proxy-brute-force wiki!
+# Welcome to the Proxy-Brute-Force wiki!
 
 ## Usage:
 
